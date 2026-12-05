@@ -103,6 +103,12 @@
       "snapshot_sha256": "9eb731998fdfee71730f116297d1439e48a79ba0b0c29b12414bf84e3d5054cf",
       "prev_hash": "3c3c4c63239b6cca720213f5cfc33511541c20cb19399b670a7f2b989c1eb1a9",
       "entry_hash": "d0e94112c7b0972e15c1fb0fc998072652bd7fc85c82266e49b5d1c44fcd60b3"
+    },
+    {
+      "date": "2026-12-05",
+      "snapshot_sha256": "01858bcd201075fccce831fd9439ef37ae72cfb43dfe41da4bf22963251e5ac1",
+      "prev_hash": "d0e94112c7b0972e15c1fb0fc998072652bd7fc85c82266e49b5d1c44fcd60b3",
+      "entry_hash": "861ae0e42be0b07be9d1af89ee28fd26c32d5f51feea96f7eeb26487d61f0933"
     }
   ]
 }
