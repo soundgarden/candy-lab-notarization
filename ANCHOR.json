@@ -175,6 +175,12 @@
       "snapshot_sha256": "1808f43c3fce5ee46e2f0b3cfb93521fbdbcafead1b74d4b718fc87fc766a379",
       "prev_hash": "6fd0e617e6f50931f867b17f797fc59155467af36c07cf71c5b4b82fe0f0f9f9",
       "entry_hash": "ec7e3ef8c69a8e0ea1a35570dde45dd53d6f553f0ee3555a8a4bce0b6120de80"
+    },
+    {
+      "date": "2026-12-18",
+      "snapshot_sha256": "1e3412e624621a4a7a9af8984942d3c257afbb4a912a3d37e0834ca1b8a75c5c",
+      "prev_hash": "ec7e3ef8c69a8e0ea1a35570dde45dd53d6f553f0ee3555a8a4bce0b6120de80",
+      "entry_hash": "b1d48503bc720a3e276efe555241206623a31ef7c7f6950e1699c9e97f2a8e54"
     }
   ]
 }
