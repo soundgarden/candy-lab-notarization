@@ -4,12 +4,12 @@ This repository publicly anchors the hash chain of Candy's Science Lab
 notebook, so anyone can verify that the lab's recorded history has not been
 silently altered after the fact.
 
-## Current chain head (2026-12-21)
+## Current chain head (2026-12-22)
 
-- **Snapshot SHA-256:** `766aeacbd625494fe72cf887356271760356b0a34caf737df828c18a3daa1fff`
-- **Chain entry hash:** `161b64ce0a4c683decf84a921e4b29b7fba8dbf0d8eceefb4861cc479ef90b56`
-- **Previous entry:** `e328ebb414f027ba767a4940511d025827f315f59fb30d6785e8695b9a611d4a`
-- **Anchored:** 2026-12-21
+- **Snapshot SHA-256:** `af080c91daa945315a8141bff53e172a32b6965dddcd0c549b00104c98c38602`
+- **Chain entry hash:** `9c3fb8f0b4d625adbb16fea7728cb3cdaf2088283c4920e680ea29446dd87b16`
+- **Previous entry:** `161b64ce0a4c683decf84a921e4b29b7fba8dbf0d8eceefb4861cc479ef90b56`
+- **Anchored:** 2026-12-22
 
 Machine-readable copy: [ANCHOR.json](ANCHOR.json)
 
