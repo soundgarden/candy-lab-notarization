@@ -265,6 +265,12 @@
       "snapshot_sha256": "f7550a8af0e2ddb84b273a10ac5553b595d96fefeceecea95364e5bf26590fac",
       "prev_hash": "af620cea0810b2f83d006bd74c7fb72c7ffbef9d34a97add52b2302479f51992",
       "entry_hash": "90d7471d97c0586b6aeae853d766df818c028b7d0cd1db55eb13c28a9e7f7cb4"
+    },
+    {
+      "date": "2027-01-02",
+      "snapshot_sha256": "1472f34928aaa4243ca2213d1e3a344ff2f508494666665d6250a102dd1fd9c0",
+      "prev_hash": "90d7471d97c0586b6aeae853d766df818c028b7d0cd1db55eb13c28a9e7f7cb4",
+      "entry_hash": "b8a3183836c613764611c28bf9648e89565d2df31211b23cbffc6ab16f32d764"
     }
   ]
 }
